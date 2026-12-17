@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Deaf History | Home</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="asl-header">
+        <h1>American Sign Language</h1>
+        <h2>Language, Culture, and Community</h2>
+        <p>Discover the history and importance of Deaf culture.</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="history.html">History</a>
+        <a href="education.html">Deaf Education</a>
+        <a href="culture.html">ASL &amp; Deaf Culture</a>
+        <a href="advocacy.html">Rights &amp; Advocacy</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="asl-main">
+
+        <!-- Hero Section -->
+        <section class="asl-hero">
+            <h2>Welcome to the World of ASL</h2>
+            <p>
+                American Sign Language is a visual language with a rich
+                history, culture, and community. Explore the stories,
+                achievements, and experiences of Deaf people.
+            </p>
+        </section>
+
+        <!-- Slideshow Section -->
+        <section class="slideshow-section">
+
+            <h2>Discover Deaf History</h2>
+            <p>Explore important moments and stories in Deaf history.</p>
+
+            <div class="cycle-slideshow"
+                data-cycle-fx="fade"
+                data-cycle-speed="1000"
+                data-cycle-timeout="4000"
+                data-cycle-prev="#prev"
+                data-cycle-next="#next"
+                data-cycle-pager="#slideshow-pager"
+                data-cycle-pager-template="<span></span>">
+
+                <img src="images/Deaf-history1.png"
+                     alt="Historical photograph related to Deaf history">
+
+                <img src="images/Deaf-history2.png"
+                     alt="Historical photograph showing Deaf education">
+
+                <img src="images/Deaf-story3.png"
+                     alt="People communicating through sign language">
+
+            </div>
+
+            <!-- Slideshow Controls -->
+            <div class="slideshow-controls">
+
+                <button type="button" id="prev" aria-label="Previous slide">
+                    Previous
+                </button>
+
+                <div id="slideshow-pager"></div>
+
+                <button type="button" id="next" aria-label="Next slide">
+                    Next
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Deaf Culture Cards -->
+        <section class="culture-content">
+
+            <h2>Explore Deaf Culture</h2>
+
+            <div class="culture-grid">
+
+                <article class="culture-card">
+                    <h3>ASL Language</h3>
+                    <p>
+                        ASL is a complete visual language that uses hand
+                        movements, facial expressions, and body language.
+                    </p>
+                </article>
+
+                <article class="culture-card">
+                    <h3>Deaf Community</h3>
+                    <p>
+                        The Deaf community brings people together through
+                        shared language, experiences, and connections.
+                    </p>
+                </article>
+
+                <article class="culture-card">
+                    <h3>Deaf Culture</h3>
+                    <p>
+                        Deaf culture celebrates identity, history,
+                        traditions, and visual communication.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Message Section -->
+        <section class="asl-message">
+            <h2>Language Creates Connection</h2>
+            <p>
+                Learning about ASL and Deaf culture helps build understanding,
+                respect, and equal communication access.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="asl-footer">
+        <p>&copy; 2026 Deaf History Website. All rights reserved.</p>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Cycle2 Plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.cycle2/20140415/jquery.cycle2.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/slideshow.js"></script>
+
+</body>
+</html>

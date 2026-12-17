@@ -1,0 +1,98 @@
+/* Slideshow Section */
+.slideshow-section {
+    max-width: 950px;
+    margin: 50px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.slideshow-section h2 {
+    color: #163b65;
+    font-size: 30px;
+}
+
+.slideshow-section p {
+    margin-bottom: 25px;
+}
+
+.cycle-slideshow {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #163b65;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.cycle-slideshow img {
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+    display: block;
+}
+
+.slideshow-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Slideshow Buttons */
+.slideshow-controls button {
+    background-color: #163b65;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+
+    /* CSS Transition */
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* Button Hover Effect */
+.slideshow-controls button:hover {
+    background-color: #245b8f;
+    transform: translateY(-3px);
+}
+
+#slideshow-pager {
+    display: flex;
+    gap: 10px;
+}
+
+#slideshow-pager span {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background-color: #b7d7eb;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#slideshow-pager .cycle-pager-active {
+    background-color: #163b65;
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+    .cycle-slideshow img {
+        height: 350px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+    .cycle-slideshow img {
+        height: 250px;
+    }
+
+    .slideshow-section h2 {
+        font-size: 23px;
+    }
+}
